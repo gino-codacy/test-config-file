@@ -1,3 +1,5 @@
 ---
 exclude_paths:
   - "legacy/**"
+include_paths:
+  - "docs/guide.md"
