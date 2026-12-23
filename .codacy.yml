@@ -1,5 +1,5 @@
+---
 exclude_paths:
   - "legacy/**"
-  - "src/app.js"
 include_paths:
   - "docs/guide.md"
